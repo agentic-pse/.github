@@ -9,8 +9,7 @@ Modular, model- and harness-agnostic tooling for computational process systems e
 | [`agentic-pse`](https://github.com/agentic-pse/agentic-pse) | Public | Core PSE modeling, thermodynamics, IDAES, numerical diagnosis, verification, and plugin marketplace catalog |
 | [`pse-visualize`](https://github.com/agentic-pse/pse-visualize) | Public | Engineering visuals, plots, flowsheets, TikZ/CeTZ diagrams, Beamer/Touying slides, posters, scientific prose checks, and PyMuPDF visual QA |
 | [`pse-sources`](https://github.com/agentic-pse/pse-sources) | Public | Tool-agnostic literature search, citation/retraction verification, dataset lineage, figure digitization, and optional Zotero companion |
-| [`benchmarks`](https://github.com/agentic-pse/benchmarks) | Public | Benchmark methodology and redacted aggregate leaderboards |
-| `pse-bench` | Private | Holdout PSE agent evaluation harness (feeds redacted aggregates into `benchmarks`) |
+| [`benchmarks`](https://github.com/agentic-pse/benchmarks) | Public | Benchmark methodology and redacted aggregate leaderboards from private evaluation runs |
 
 ## Loose-Coupling Contract
 
